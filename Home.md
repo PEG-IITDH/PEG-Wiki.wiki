@@ -20,12 +20,12 @@ The research work undertaken in the lab falls under the following categories:
 ## Events
 
 ## People
-The group consists of Faculty, staff and students. More details are on the [People](people) page.
+The group consists of Faculty, staff and students. More details are on the [People](People) page.
 
 ### Links
 - [Power Group homepage](https://sites.google.com/iitdh.ac.in/peg-iitdh)
 - [Power Lab Git Repo](https://gitea.iitdh.ac.in/PEG)
-- [Power Lab Wiki]()
+- [Power Lab Wiki](https://gitea.iitdh.ac.in/PEG/PEG-Wiki/wiki)
 
 #### For New Users
 This wiki is hosted within Gitea. To learn how to edit and extend this wiki, click [here](Editing).
