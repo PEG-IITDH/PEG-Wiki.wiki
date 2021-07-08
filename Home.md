@@ -11,7 +11,7 @@ The research work undertaken in the lab falls under the following categories:
 
 #### Resources
 * Hardware
-* Software
+* [Software](software)
 * Coursework
 
 #### Events
