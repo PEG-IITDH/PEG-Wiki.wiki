@@ -10,7 +10,10 @@ The power group at IIT-Dharwad works on research, teaching and outreach in all t
 
 # Research
 The research work undertaken in the lab falls under the following categories:
-- Power Converters
+- Power Converters and Control
+- Power System Dynamics and Protection
+- Microgrids and Distributed generation
+- Electric Vehicles and Chargers
 
 ## Resources
 * [Hardware](Hardware)
