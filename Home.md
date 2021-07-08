@@ -13,11 +13,12 @@ The research work undertaken in the lab falls under the following categories:
 - Power Converters
 
 ## Resources
-* Hardware
+* [Hardware](Hardware)
 * [Software](Software)
-* Coursework
+* [Coursework / Course Material](Courses)
 
 ## Events
+* No events coming up. For past events (and some recordings) see the [events page on the group site](https://sites.google.com/iitdh.ac.in/peg-iitdh/events).
 
 ## People
 The group consists of Faculty, staff and students. More details are on the [People](People) page.
