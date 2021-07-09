@@ -1,6 +1,4 @@
-![](images/PEG-IITDH-Logo-1.png)
-
-![Cat](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRK4ODzh_O2Yi6Mq1-1Qdvppx_ba2adZFWsnWr4jixVTT04X0B3Pf-2kv06QnDMzM_3NV0&usqp=CAU)
+![PEG Logo](images/PEG-IITDH-Logo-1.png|200px)
 
 # Introduction
 Welcome to the Wiki of the Power and Energy Group, IIT Dharwad.
