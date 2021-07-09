@@ -34,5 +34,5 @@ The group consists of Faculty, staff and students. More details are on the [Peop
 - [Power Lab Wiki](https://gitea.iitdh.ac.in/PEG/PEG-Wiki/wiki)
 
 #### For New Users
-This wiki is hosted within Gitea. To learn how to edit and extend this wiki, click [here](Editing).
-Please note that you need to log in to gitea for editing it. New students joining the group should see [this checklist](NewStudentChecklist)
+1. New students joining the group should see [this checklist](NewStudentChecklist)
+2. This wiki is hosted within Gitea. To learn how to edit and extend this wiki, click [here](Editing).
