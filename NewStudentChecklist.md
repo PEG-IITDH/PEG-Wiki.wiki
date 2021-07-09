@@ -18,12 +18,14 @@ having to download all packages from the internet, and greately speeds up instal
 and update.
 4. We use Slack messenger as a fast and convenient chat tool. See instructions [here](Slack).
 
-## Email and Subscriptions:
+## Subscriptions and Permissions:
 1. PEG students must make sure that they are subscribed to the `power-students` slack channel
 2. PEG students must make sure they are subscribed to the PEG Mailing Email List [here](https://groups.google.com/g/peg-iitdh).
 3. Visit the [PEG webpage](https://sites.google.com/iitdh.ac.in/peg-iitdh) and add/update your details there.
 4. See the [Events page](https://sites.google.com/iitdh.ac.in/peg-iitdh/events) for past and upcoming events
 5. Periodically watch the [Conference Calendar](https://sites.google.com/iitdh.ac.in/peg-iitdh/conference-calendar) to see which conferences are coming up and when the deadlines are. Publishing is the yardstick by which research is measured (whether one agrees with it or not).
+6. Check that you have access to the [Shared Drive on Google Drive](https://drive.google.com/drive/folders/1koNxDj-tU745lC0TRbBFPOU3eoFuiHjK?usp=sharing)  which contains lots of resources related to the group.
+7. Learn to use Git and set up your account on [gitea.iitdh.ac.in](gitea.iitdh.ac.in/). See instructions [here](Git)
 
 ## Misc:
 1. Use Google Drive to backup / store work data regularly - set aside a time to do so each week and make it a habit right at the beginning of your program. Purchase an external hard drive if needed as a second backup.
