@@ -30,7 +30,7 @@ The group consists of Faculty, staff and students. More details are on the [Peop
 
 ### Links
 - [Power Group homepage](https://sites.google.com/iitdh.ac.in/peg-iitdh)
-- [Power Lab Git Repo](https://gitea.iitdh.ac.in/PEG)
+- [Power Lab Git Repo](https://gitea.iitdh.ac.in/PEG) and [Github Mirror](https://github.com/PEG-IITDH)
 - [Power Lab Wiki](https://gitea.iitdh.ac.in/PEG/PEG-Wiki/wiki)
 
 #### For New Users
