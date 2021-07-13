@@ -3,8 +3,8 @@
 [gEDA](http://www.geda-project.org/) is a collection of free software tools for Electronics Design. Unlike other EDA tools, gEDA is designed to be a collection  of tools that can work together, rather than a single large monolothic tool.
 
 # Tools
-#[| gSCHEM]([gschem)] is a schematic capture tool. 
-#[is the Netlister
+#[gSCHEM](gSchem) is a schematic capture tool. 
+#[gnetlist](Gnetlist) is the Netlister
 #[[gEDA-PCB| PCB]([gnetlist]])] is a PCB Layout tool
 
 # Other Tools
