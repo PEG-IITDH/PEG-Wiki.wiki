@@ -4,8 +4,8 @@ Here are some resources related to the software tools used in lab.
 * [gEDA](gEDA)
 * nSPICE
 * PCB and pcb-rnd
-*MATLAB / Simulink
-*[Plecs](Plecs)
+* MATLAB / Simulink
+* [Plecs](Plecs)
 
 ## Documentation
 * Latex
