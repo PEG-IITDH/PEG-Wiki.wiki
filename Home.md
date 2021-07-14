@@ -11,11 +11,13 @@ As with any wiki, the strength of the Power Lab Wiki lies in its contributors. I
 The power group at IIT-Dharwad works on research, teaching and outreach in all things related to clean and sustainable electric energy systems. Follow us on [twitter](https://twitter.com/peg_iitdh), or check out the [latest news](News).
 
 # Research
-The research work undertaken in the lab falls under the following categories:
+The research work undertaken in the lab broadly falls under the following categories:
 - Power Converters and Control
 - Power System Dynamics and Protection
 - Microgrids and Distributed generation
 - Electric Vehicles and Chargers
+
+Details of all current and past [Projects are here](Projects)
 
 ## Resources
 * [Hardware](Hardware)
