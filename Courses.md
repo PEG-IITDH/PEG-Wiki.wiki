@@ -1,4 +1,9 @@
-This page lists courses offered 
+##### Institute courses offered by PEG Faculty:
 
 * [EE209](EE209): Introduction to Power Electronics
 * [EE434](EE434): Modeling and Control of Renewable Energy Systems
+
+##### Other Course Resources
+1. Rhode & Shcwarz webinar (recording): Effective EMI debugging with oscilloscopes [Link](https://event.on24.com/eventRegistration/EventLobbyServlet?target=reg20.jsp&mode=login&eventid=3213357&regTag=&V2=false&sourcepage=register)
+2. Internal directory on [Google Drive](https://drive.google.com/drive/folders/1koNxDj-tU745lC0TRbBFPOU3eoFuiHjK?usp=sharing)
+
