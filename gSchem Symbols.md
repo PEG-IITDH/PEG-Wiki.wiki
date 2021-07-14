@@ -8,9 +8,8 @@
     Use the pin name mentioned in the device datasheet as your
     'pinlabel'. 'pinnumber' and 'pinseq' have the same value unless you
     are using [slotting](slotting "wikilink"). 'pintype' should be one
-    of the ten values mentioned in the ![ gEDA Master Attribute
-    Document](geda-attributes-Hvezda.pdf
-    " gEDA Master Attribute Document") and should be in lower case.
+    of the ten values mentioned in the [gEDA Master Attribute
+    Document](http://web.mit.edu/~geda/arch/sun4x_59/versions/20060124/share/doc/geda-doc/attributes/attributes.pdf "gEDA Master Attribute Document") and should be in lower case.
 3.  Add at least the following symbol attributes to the symbol:
     'refdes', 'device', 'value', 'description', 'author', 'numslots' and
     'footprint'
