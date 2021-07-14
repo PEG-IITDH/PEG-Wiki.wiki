@@ -1,6 +1,6 @@
 ##### Sponsored Projects 
-1. SERB - [satish](Satish)
-2. SERB - [kabhijit](kabhijit)
+1. SERB - (Satish)
+2. SERB - (Abhijit)
 3. TIH - consortium mode
 
 ##### Consultancy Projects
