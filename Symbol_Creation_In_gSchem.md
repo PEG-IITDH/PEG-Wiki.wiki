@@ -9,7 +9,7 @@
 ## Hierarchical Symbols
 These are symbols which represent underlying schematics (or netlists). There are some additional requirements in this case: #''Source='' attribute pointing to source schematic #''model-name='' attribute pointing to model name or subcircuit name with parameters #''file='' pointing to relative path of the sub-circuit prototype (SPICE subckt file)
 
-##Also see:
+## Also see:
 1. Some guidelines on the gEDA library page: on http://www.gedasymbols.org/csv.html
 2. See the [[File:geda-attributes-Hvezda.pdf | gEDA Master Attribute Document]] for the meanings of the attributes.
 3. Automated tool for converting schematic to symbol: [[geda_sch2sym]]
