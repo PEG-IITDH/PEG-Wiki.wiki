@@ -34,7 +34,7 @@ There are some additional requirements in this case:
 
 1.  Some guidelines on the gEDA library page: on
     <http://www.gedasymbols.org/csv.html>
-2.  See the ![ gEDA Master Attribute
+2.  See the [gEDA Master Attribute
     Document](http://web.mit.edu/~geda/arch/sun4x_59/versions/20060124/share/doc/geda-doc/attributes/attributes.pdf
     " gEDA Master Attribute Document") for the meanings of the
     attributes.
