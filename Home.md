@@ -3,7 +3,7 @@
 # Introduction
 Welcome to the Wiki of the Power and Energy Group, IIT Dharwad.
 
-The wiki has set up in response to a need for maintaining a central database of information that is of common use to members of the PEG and others. The wiki is meant to be a compendium of information directly and indirectly relevant to  work carried out in the group.
+The wiki has set up in response to a need for maintaining a collaborative repository of information that is of common use to members of the PEG and others. The wiki is meant to be a compendium of information directly and indirectly relevant to  work carried out in the group.
 
 As with any wiki, the strength of the Power Lab Wiki lies in its contributors. If you think there is something you know and can share, add it!
 
