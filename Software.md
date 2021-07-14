@@ -6,6 +6,7 @@ Here are some resources related to the software tools used in lab.
 * PCB and pcb-rnd
 * MATLAB / Simulink
 * [Plecs](Plecs)
+* EasyEDA: [easyeda.com](easyeda.com)
 
 ## Documentation
 * Latex
