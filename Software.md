@@ -8,6 +8,9 @@ Here are some resources related to the software tools used in lab.
 * [Plecs](Plecs)
 * EasyEDA: [easyeda.com](easyeda.com)
 
+## Computation
+* [Octave](Octave)
+
 ## Documentation
 * Latex
 * Inkscape
