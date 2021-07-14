@@ -3,7 +3,7 @@ gSchem is a schematic editor and is a part of the gEDA software package. Full do
 
 gSchem supports construction of [hierarchical schematics](gSchemHierarchicalSchematics) also.
 
-For creation of component symbols using gschem, guidelines are [here](Symbol_Creation_In_gSchem).
+For creation of component symbols using gschem, guidelines are [here](gSchem Symbols).
 
 For customising the color scheme see the thread on gEDA-User titled "gschem default grid style" dated March 25 2013
 
