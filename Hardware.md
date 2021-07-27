@@ -9,7 +9,8 @@
 
 ## Development Boards and Platforms
 
-
 ## Other Resources
 ### Custom Proto boards:
 1. See https://github.com/rxseger/kicad-proto-pcb?s=09
+
+## [Purchasing](PurchasingComponents)
