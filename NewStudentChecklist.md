@@ -14,7 +14,7 @@ account - this is used to access all non-google resources, like the institute Wi
 [Git Repositories](https://gitea.iitdh.ac.in/), FTP service, 
 3. If you use Linux, [please add the institute repos to your package manager](https://intranet.iitdh.ac.in:444/CCS/FTP/How%20to%20Access%20IITDH%E2%80%99s%20FTP%20in%20Your%20PC.pdf).
 This enables your OS to install packages from the local server instead of
-having to download all packages from the internet, and greately speeds up installation
+having to download all packages from the internet, and greatly speeds up installation
 and update.
 4. We use Slack messenger as a fast and convenient chat tool. See instructions [here](Slack).
 
