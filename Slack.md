@@ -6,6 +6,9 @@ Slack is designed for fast and easy "work" communication. Functionally it is sim
 4. Easy to keep conversations segregated using threads, and public and private channels.
 
 # Getting Started:
-1. **Create an account**:Create an account on slack using your *iitdh.ac.in email - this will automatically add you to a workspace called "IITDH-all". Anyone with an IITDH email is allowed to join this workspace.
-2. **Install the Apps**: (optional) install the Slack app on mobile, and/or Slack app for desktop.
-2. **Channels**: Slack is organised into channels. On the left you will see a number of channels - some are public and some are private. Two public channels are `#iit-dharwad-all` and `#random`, and you will be added to topic-specific or project-specific private channels as needed.
+1. **Join Slack**:
+Click [here](https://slack.com/get-started#/find ) to open slack and enter your \*iitdh.ac.in email address.
+Once you enter the confirmation code you will see all the workspaces that you can join. Please join the "iitdh-all" workspace that has a black-and-white institute logo as the icon. Anyone with an IITDH email is allowed to join this workspace.
+2. Faculty members who join slack may please [send an email](mailto:kabhijit@iitdh.ac.in?subject=IITDHFaculty-Slack") to be added to the faculty-only slack workspace as well.
+3. **Install the Apps**: (optional) install the Slack app on mobile, and/or Slack app for desktop.
+4. **Channels**: Slack is organised into channels. On the left you will see a number of channels - some are public and some are private. Two public channels are `#iit-dharwad-all` and `#random`, and you will be added to topic-specific or project-specific private channels as needed.
