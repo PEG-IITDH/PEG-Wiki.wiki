@@ -22,3 +22,7 @@ Here are some resources related to the software tools used in lab.
 ## Web Apps / Calculators
 * [MUST Online Calculator Tool](http://mustcalculate.com/electronics/) for a variety of common electronics calculations.
 
+## Collaboration
+* We use the IIT-Dharwad Google Apps ecosystem (Google Drive, Gmail, etc) for most things.
+* For group-wide chat please join Slack messenger. [Click here for instructions](Slack).
+
