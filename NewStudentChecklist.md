@@ -19,7 +19,7 @@ and update.
 4. We use Slack messenger as a fast and convenient chat tool. See instructions [here](Slack).
 
 ## Subscriptions and Permissions:
-1. PEG students must make sure that they are subscribed to the `power-students` slack channel
+1. PEG students should [join Slack messenger](Slack) and make sure that they are subscribed to the `power-students` slack channel
 2. PEG students must make sure they are subscribed to the PEG Mailing Email List [here](https://groups.google.com/g/peg-iitdh).
 3. Visit the [PEG webpage](https://sites.google.com/iitdh.ac.in/peg-iitdh) and add/update your details there.
 4. See the [Events page](https://sites.google.com/iitdh.ac.in/peg-iitdh/events) for past and upcoming events
