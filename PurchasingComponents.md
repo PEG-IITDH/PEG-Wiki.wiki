@@ -10,3 +10,63 @@
 * Location: [geo:15.344590,75.142911](geo://15.344590,75.142911)
 * Contact Number: +91 94487 46983 (Call, text, Whatsapp)
 * Note that the phone number listed on GoogleMaps is incorrect as of 2021-07-27
+
+### Online/Personal visit 
+##### Delhi,bhagirath palace
+###### MBK DYNAMIC INC
+* Supplies only Ferrite related magnetic parts
+* Location:496, lajpat Rai market, bhagirath palace
+* Email: mbkdynamic@rediffmail.com
+* Contact number: 011-23865081, 23866274
+
+### Online/Personal visit
+##### Delhi Bhagirath palace
+###### DEE KAY ENTERPRISES
+* For transformer laminations (Cores), Clamps, Chasis
+* Location: Opp coal depot, Old lajpat rai market, pin 110006
+* Contact: 9899997830, 7838074848
+
+### Online/Personal Visit
+##### Malviya Nagar, New delhi
+###### Janak Electronics
+* General purpose electronics parts
+* Location: F-12/10, malviya NagarRd,Block F, PIN: 110017
+* Contact: 01126684658
+
+### Personal Visit
+##### Hubballi 
+###### Amar deep
+* Winding wires
+* Location: Power complex, murusavirmath road,hubali-28
+* Contact:08362365123
+
+### Personal Visit
+##### Hubballi 
+###### Akbar Electricals and Engineering 
+* Rewinding & Repairs
+* Bamapur chowk, PB road, Hubballi-28
+* Contact : 9343100083
+
+### Personal Visit
+##### Hubballi 
+###### Hasmukh Electricals
+* Winding wires
+* Belagau gali cross, Babasan gali, Hubballi-20
+* Contact :9448462069, 9739865941
+
+### Personal Visit
+##### Hubballi 
+###### Pooja Electricals
+* Electricals goods, General purpose wiring
+* VGM towers new myadar oni circle, Hubballi-20
+* Contact :8050321886
+
+
+### Personal Visit
+##### Hubballi 
+###### Mahalakshmi electronics
+* hand winding for transformer cores
+* kittur building, Ullagadimath road, hubballi-28
+* Contact: 9844755707
+
+
