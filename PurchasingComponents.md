@@ -11,7 +11,7 @@
 * Contact Number: +91 94487 46983 (Call, text, Whatsapp)
 * Note that the phone number listed on GoogleMaps is incorrect as of 2021-07-27
 
-### Online/Personal visit 
+### Personal visit 
 ##### Delhi,bhagirath palace
 ###### MBK DYNAMIC INC
 * Supplies only Ferrite related magnetic parts
@@ -19,14 +19,14 @@
 * Email: mbkdynamic@rediffmail.com
 * Contact number: 011-23865081, 23866274
 
-### Online/Personal visit
+### Personal visit
 ##### Delhi Bhagirath palace
 ###### DEE KAY ENTERPRISES
 * For transformer laminations (Cores), Clamps, Chasis
 * Location: Opp coal depot, Old lajpat rai market, pin 110006
 * Contact: 9899997830, 7838074848
 
-### Online/Personal Visit
+### Personal Visit
 ##### Malviya Nagar, New delhi
 ###### Janak Electronics
 * General purpose electronics parts
