@@ -69,4 +69,18 @@
 * kittur building, Ullagadimath road, hubballi-28
 * Contact: 9844755707
 
+### Personal Visit
+##### Hubballi 
+###### Metcraft
+* metal laser cutting
+* Mumbai Hwy, Tarihal Industrial Area, Hubli,pin-580030
+* contact: 9902595598
+
+### Personal Visit
+##### Hubballi 
+###### Unique Metal Arts
+* Metal laser cutting
+* Shop no.-10 in basement, siddarooda complex, Vikas Nagar, Hubli-580029
+* Contact: 9035109272
+
 
