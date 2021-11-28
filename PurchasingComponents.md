@@ -76,11 +76,6 @@
 * Mumbai Hwy, Tarihal Industrial Area, Hubli,pin-580030
 * contact: 9902595598
 
-### Personal Visit
-##### Hubballi 
-###### Unique Metal Arts
-* Metal laser cutting
-* Shop no.-10 in basement, siddarooda complex, Vikas Nagar, Hubli-580029
-* Contact: 9035109272
+
 
 
