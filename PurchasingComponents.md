@@ -79,8 +79,8 @@
 ### Personal Visit
 ##### Belur industrial area 
 ###### Beamlasers engineering
-*Belur industrial area, behind Sumit auto works
-*conact:9343125623
+* Belur industrial area, behind Sumit auto works
+* conact:9343125623
 
 
 
