@@ -76,6 +76,12 @@
 * Mumbai Hwy, Tarihal Industrial Area, Hubli,pin-580030
 * contact: 9902595598
 
+### Personal Visit
+##### Belur industrial area 
+###### Beamlasers engineering
+*Belur industrial area, behind Sumit auto works
+*conact:9343125623
+
 
 
 
