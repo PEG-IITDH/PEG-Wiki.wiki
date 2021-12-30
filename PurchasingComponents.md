@@ -79,6 +79,7 @@
 ### Personal Visit
 ##### Belur industrial area 
 ###### Beamlasers engineering
+* Metal laser cutting, SS steel
 * Belur industrial area, behind Sumit auto works
 * conact:9343125623
 
