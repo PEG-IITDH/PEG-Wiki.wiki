@@ -87,7 +87,15 @@
 ##### Dharwad 
 ###### A.B. Machine Tools (contact person: Ashok asundi)
 * Welding components,connecting lugs,transformer winding
+* LEA complex #3,near municipal corporation, dharwad-01
 * conact:8618159569
+ 
+### Personal Visit
+##### Belur industrial area 
+###### Kannada technologies
+* Welding components,connecting lugs,transformer winding
+* Belur industrial area, Near nandu chemicals
+* conact:8412010239
 
 
 
