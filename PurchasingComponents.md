@@ -83,6 +83,12 @@
 * Belur industrial area, behind Sumit auto works
 * conact:9343125623
 
+### Personal Visit
+##### Dharwad 
+###### A.B. Machine Tools (contact person: Ashok asundi)
+* Welding components,connecting lugs,transformer winding
+* conact:8618159569
+
 
 
 
