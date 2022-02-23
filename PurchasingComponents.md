@@ -1,7 +1,12 @@
 ## Purchasing Electronics Components
 
 #### Online
-
+1) https://www.mgsuperlabs.co.in/estore/index.php?route=common/home
+2) https://www.electronicscomp.com/
+3) https://www.evelta.com/
+4) https://www.electroncomponents.com/
+5) https://www.mouser.in/
+6) https://www.elementzonline.com/
 
 #### Hubli / Dharwad
 
