@@ -6,4 +6,4 @@
 ##### Other Course Resources
 1. Rhode & Shcwarz webinar (recording): Effective EMI debugging with oscilloscopes [Link](https://event.on24.com/eventRegistration/EventLobbyServlet?target=reg20.jsp&mode=login&eventid=3213357&regTag=&V2=false&sourcepage=register)
 2. Internal directory on [Google Drive](https://drive.google.com/drive/folders/1koNxDj-tU745lC0TRbBFPOU3eoFuiHjK?usp=sharing)
-
+3. Design of DC DC Converters with saturating inductors [Link](https://event.on24.com/wcc/r/3649775/0A731B2D07508214EA17D4DB53426F53)
