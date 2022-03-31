@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 ![PEG Logo](images/PEG-IITDH-Logo-200px.png)
 
 ## Introduction
