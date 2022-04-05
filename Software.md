@@ -7,6 +7,7 @@ Here are some resources related to the software tools used in lab.
 * MATLAB / Simulink
 * [Plecs](Plecs)
 * EasyEDA: [easyeda.com](easyeda.com)
+* [Component Libraries](Component Libraries)
 
 ## Computation
 * [Octave](Octave)
