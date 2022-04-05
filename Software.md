@@ -1,13 +1,14 @@
 Here are some resources related to the software tools used in lab.
 
 ## Electronic Design Automation (EDA) and Simulation
+* [KiCAD](KiCAD)
 * [gEDA](gEDA)
 * nSPICE
 * PCB and pcb-rnd
 * MATLAB / Simulink
 * [Plecs](Plecs)
 * EasyEDA: [easyeda.com](easyeda.com)
-* [Component Libraries](Component Libraries)
+* [Component Libraries](Component-Libraries)
 
 ## Computation
 * [Octave](Octave)
