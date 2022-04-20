@@ -26,7 +26,7 @@ Details of all current and past [Projects are here](Projects)
 * [Hardware](Hardware)
 * [Software](Software)
 * [Coursework / Course Material](Courses)
-* [App Notes, Whitepapers and other resources](Docs)
+* [App Notes, Whitepapers and other resources](AppNotes)
 
 ## Events
 * No events coming up. For past events (and some recordings) see the [events page on the group site](https://sites.google.com/iitdh.ac.in/peg-iitdh/events).
