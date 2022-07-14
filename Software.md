@@ -14,7 +14,7 @@ Here are some resources related to the software tools used in lab.
 * [Octave](Octave)
 
 ## Documentation
-* Latex
+* Latex: [Write in Latex : http://surya.dese.iisc.ac.in/PE-wiki/index.php/Latex]
 * Inkscape
 * Jabref (Reference Management)
 * Document Converters
