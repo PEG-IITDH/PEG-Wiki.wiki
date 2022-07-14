@@ -15,8 +15,8 @@ Here are some resources related to the software tools used in lab.
 
 ## Documentation
 * Latex- https://people.inf.ethz.ch/markusp/teaching/guides/guide-tables.pdf
-         https://tex.stackexchange.com/questions/112343/beautiful-table-samples
-         http://surya.dese.iisc.ac.in/PE-wiki/index.php/Latex
+*         https://tex.stackexchange.com/questions/112343/beautiful-table-samples
+*         http://surya.dese.iisc.ac.in/PE-wiki/index.php/Latex
 * Inkscape
 * Jabref (Reference Management)
 * Document Converters
