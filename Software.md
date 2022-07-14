@@ -14,7 +14,7 @@ Here are some resources related to the software tools used in lab.
 * [Octave](Octave)
 
 ## Documentation
-* Latex: https://gitea.iitdh.ac.in:443/PEG/PEG-Wiki.wiki.git
+* Latex: https://gitea.iitdh.ac.in/PEG/PEG-Wiki/wiki/_new
 * Inkscape
 * Jabref (Reference Management)
 * Document Converters
