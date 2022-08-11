@@ -29,4 +29,5 @@ and update.
 
 ## Misc:
 1. Use Google Drive to backup / store work data regularly - set aside a time to do so each week and make it a habit right at the beginning of your program. Purchase an external hard drive if needed as a second backup.
+2. Systematically "learn" to be a good researcher. Some resources are [here](https://twitter.com/vjjan91/status/1406999548602376198) and [here](https://drive.google.com/drive/folders/1toQv4gx07M6RhV863BpZyuRJsMdJq154?usp=sharing)
 
