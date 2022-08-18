@@ -26,6 +26,7 @@ and update.
 5. Periodically watch the [Conference Calendar](https://sites.google.com/iitdh.ac.in/peg-iitdh/conference-calendar) to see which conferences are coming up and when the deadlines are. Publishing is the yardstick by which research is measured (whether one agrees with it or not).
 6. Check that you have access to the [Shared Drive on Google Drive](https://drive.google.com/drive/folders/0AJ5ZEPtGnu74Uk9PVA)  which contains lots of resources related to the group.
 7. Learn to use Git and set up your account on [gitea.iitdh.ac.in](gitea.iitdh.ac.in/). See instructions [here](Git)
+8. Get yourself added to the [PEG-All group on IITdh-Gitee](https://gitea.iitdh.ac.in/org/PEG/teams/peg-all)
 
 ## Misc:
 1. Use Google Drive to backup / store work data regularly - set aside a time to do so each week and make it a habit right at the beginning of your program. Purchase an external hard drive if needed as a second backup.
